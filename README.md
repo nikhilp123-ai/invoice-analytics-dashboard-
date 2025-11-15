@@ -1,20 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+📊 Invoice Analytics Dashboard — Full Stack Assignment
 
-# Run and deploy your AI Studio app
+This project is a production-grade React + TypeScript + Vite application that displays analytics based on invoice and vendor datasets.
+It includes:
 
-This contains everything you need to run your app locally.
+✔ Dashboard with dynamic charts
+✔ Spend analytics
+✔ Vendor insights
+✔ Invoice data table
+✔ “Chat with Data” interface (UI only in this version)
 
-View your app in AI Studio: https://ai.studio/apps/drive/1p5Phk5uvs22dusQRazVpFDKrf26xEjzq
+🚀 Tech Stack
+Frontend
 
-## Run Locally
+React 18
 
-**Prerequisites:**  Node.js
+TypeScript
 
+Vite
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+TailwindCSS
+
+Chart.js / React-chartjs-2
+
+Axios
+🧩 Features
+📊 Dashboard
+
+Total spend
+
+Total invoices processed
+
+Average invoice value
+
+Category-wise spend
+
+Vendor-wise spend
+
+Monthly spend trend
+
+Full-screen invoice table
+
+💬 Chat With Data
+
+Basic chat UI
+
+Accepts natural language queries
+
+Responds using static dataset (extendable to Vanna AI or Groq)
